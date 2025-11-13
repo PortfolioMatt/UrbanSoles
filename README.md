@@ -1,6 +1,6 @@
 # UrbanSoles 👟
 
-Una aplicación moderna de comercio electrónico especializada en calzado urbano, desarrollada con React, TypeScript y Vite.
+Una aplicación moderna de comercio electrónico especializada en calzado urbano, desarrollada con React, TypeScript y Vite. Puede visitar el sitio desplegado en [urban-soles.netlify.app](urban-soles.netlify.app)
 
 ## 📋 Descripción
 
